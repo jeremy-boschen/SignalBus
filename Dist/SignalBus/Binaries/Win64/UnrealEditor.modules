@@ -1,0 +1,8 @@
+{
+	"BuildId": "47537391",
+	"Modules": 
+	{
+		"SignalBus": "UnrealEditor-SignalBus.dll",
+		"SignalBusTests": "UnrealEditor-SignalBusTests.dll"
+	}
+}
