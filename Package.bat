@@ -4,7 +4,7 @@ setlocal EnableExtensions
 set "SCRIPT_DIR=%~dp0"
 if "%SCRIPT_DIR:~-1%"=="\" set "SCRIPT_DIR=%SCRIPT_DIR:~0,-1%"
 
-set "ENGINE_ROOT=D:\epic\UE_5.7"
+set "ENGINE_ROOT=D:\epic\UE_5.8"
 set "RUN_UAT=%ENGINE_ROOT%\Engine\Build\BatchFiles\RunUAT.bat"
 set "PLUGIN_UPLUGIN=%SCRIPT_DIR%\Plugins\SignalBus\SignalBus.uplugin"
 set "PACKAGE_DIR=%SCRIPT_DIR%\Dist\SignalBus"
